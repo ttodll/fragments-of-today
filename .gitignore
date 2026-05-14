@@ -1,0 +1,14 @@
+node_modules/
+.env
+backend/.env
+frontend/.env
+uploads/
+derived/
+data/
+*.zip
+test/
+backend/cookies.txt
+.DS_Store
+dist/
+build/
+models/

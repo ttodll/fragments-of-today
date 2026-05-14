@@ -1,0 +1,251 @@
+.page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 32px 16px 48px;
+  color: #2d3748;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.headerTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.backLink {
+  display: inline-block;
+  margin-bottom: 12px;
+  text-decoration: none;
+  color: #5a6b7d;
+  font-weight: 600;
+}
+
+.backLink:hover {
+  color: #334155;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  line-height: 1.15;
+  color: #253244;
+}
+
+.description {
+  margin: 8px 0 0;
+  color: #667085;
+  line-height: 1.6;
+}
+
+.headerActions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.formCard {
+  border-radius: 22px;
+  border: 1px solid rgba(122, 146, 184, 0.14);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 18px 42px rgba(62, 84, 109, 0.08);
+  backdrop-filter: blur(8px);
+  padding: 22px;
+}
+
+.cardIntro {
+  margin-bottom: 18px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7a92b8;
+  font-weight: 700;
+}
+
+.sectionTitle {
+  margin: 0;
+  color: #253244;
+  line-height: 1.2;
+}
+
+.sectionText {
+  margin: 10px 0 0;
+  color: #667085;
+  line-height: 1.6;
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+  max-width: 620px;
+}
+
+.fieldGroup {
+  display: grid;
+  gap: 6px;
+}
+
+.label {
+  font-weight: 600;
+  color: #344054;
+}
+
+.fileInput,
+.select,
+.textInput {
+  display: block;
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid #d6dde6;
+  border-radius: 12px;
+  background: #ffffff;
+  box-sizing: border-box;
+  font: inherit;
+  color: #253244;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.fileInput:focus,
+.select:focus,
+.textInput:focus {
+  outline: none;
+  border-color: #7a92b8;
+  box-shadow: 0 0 0 4px rgba(122, 146, 184, 0.14);
+}
+
+.helpText {
+  margin: 0;
+  font-size: 14px;
+  color: #667085;
+}
+
+.fileInfoCard {
+  border: 1px solid rgba(122, 146, 184, 0.14);
+  border-radius: 16px;
+  padding: 14px;
+  background: #f8fafb;
+}
+
+.fileInfoText {
+  margin: 0 0 6px 0;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.fileInfoText:last-child {
+  margin-bottom: 0;
+}
+
+.errorCard,
+.successCard {
+  border-radius: 14px;
+  padding: 14px;
+  line-height: 1.6;
+}
+
+.errorCard {
+  border: 1px solid rgba(214, 76, 76, 0.14);
+  background: rgba(255, 243, 242, 0.92);
+  color: #b42318;
+}
+
+.successCard {
+  border: 1px solid rgba(76, 175, 128, 0.18);
+  background: rgba(236, 253, 243, 0.92);
+  color: #027a48;
+}
+
+.formActions {
+  padding-top: 4px;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  font: inherit;
+  text-decoration: none;
+  transition: transform 0.18s ease, background-color 0.18s ease,
+    color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.primaryButton {
+  border: none;
+  color: #f8fafc;
+  background: linear-gradient(180deg, #7a92b8 0%, #667f9f 100%);
+  box-shadow: 0 12px 24px rgba(90, 113, 147, 0.22);
+}
+
+.primaryButton:hover {
+  transform: translateY(-1px);
+}
+
+.primaryButton:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+.secondaryButton {
+  border: none;
+  color: #304252;
+  background: #e8eee9;
+  box-shadow: inset 0 0 0 1px rgba(76, 98, 120, 0.08);
+}
+
+.secondaryButton:hover {
+  transform: translateY(-1px);
+  background: #dce6df;
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding: 24px 16px 40px;
+  }
+
+  .headerTop {
+    flex-direction: column;
+  }
+
+  .headerActions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .headerActions .secondaryButton {
+    flex: 1;
+  }
+}
+
+@media (max-width: 560px) {
+  .formCard {
+    border-radius: 18px;
+    padding: 18px;
+  }
+
+  .primaryButton {
+    width: 100%;
+  }
+
+  .headerActions {
+    width: 100%;
+  }
+
+  .headerActions .secondaryButton {
+    width: 100%;
+    flex: unset;
+  }
+}
